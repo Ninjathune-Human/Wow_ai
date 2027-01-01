@@ -2,6 +2,10 @@
 -- Après chaque modification : augmenter REV (AAMMJJHHMMSS), puis /reload en jeu.
 WarClaudeFA.userFileLoaded = true
 
+-- Actif d'office ; /warclaude off reste respecté.
+WarClaudeFADB = WarClaudeFADB or {}
+if WarClaudeFADB.enabled == nil then WarClaudeFADB.enabled = true end
+
 local H = WarClaudeFA.helpers
 local CLASS = "WARRIOR"
 local REV = 270101173000

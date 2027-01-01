@@ -33,7 +33,7 @@ if defined NEWCFG node "%~dp0restreindre.js" "%CHAT%\bridge\config.json" || goto
 
 :done
 echo.
-echo Termine. Lance WoW, puis tape /warclaude on et /reload.
+echo Termine. Lance WoW avec ton guerrier.
 echo Pour le chat en jeu : ouvre "Lancer le chat.cmd" puis tape /wow-ai.
 pause
 exit /b 0

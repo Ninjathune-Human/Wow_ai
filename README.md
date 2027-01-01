@@ -19,7 +19,7 @@ Une interface de guerrier pour World of Warcraft: Forever, que Claude modifie à
 1. Installer WarClaude - FA.
 2. Copier `WarClaudeFA_Auras` dans `Interface\AddOns`.
 3. Fermer le jeu et ouvrir `Installer.cmd` dans ce dossier.
-4. En jeu : `/warclaude on`, puis `/reload`.
+4. Lancer le jeu avec un guerrier.
 
 Le chat en jeu demande Node.js 22.2, Git et Claude Code.
 
@@ -38,7 +38,7 @@ A warrior interface for World of Warcraft: Forever that Claude edits on request,
 1. Install WarClaude - FA.
 2. Copy `WarClaudeFA_Auras` into `Interface\AddOns`.
 3. Close the game and open `Installer.cmd` in that folder.
-4. In game: `/warclaude on`, then `/reload`.
+4. Start the game on a warrior.
 
 The in-game chat needs Node.js 22.2, Git and Claude Code.
 

@@ -36,9 +36,13 @@ const load = f => run(fs.readFileSync(path.join(addons, f), 'latin1'), f);
 load('WarClaudeFA/WarClaudeFA.lua'); load('WarClaudeFA/ClaudeHelpers.lua');
 const mine = path.join(__dirname, '..', 'WarClaudeFA_Auras', 'ClaudeAuras.lua');
 run(fs.readFileSync(mine, 'latin1'), 'ClaudeAuras.lua');
+const count = () => run(`local n=0 for _ in pairs(STORE) do n=n+1 end return tostring(n)`, 't');
+if (process.env.OFF) {
+  run(`WarClaudeFADB = { enabled = false }`, 'off'); run(fs.readFileSync(mine, 'latin1'), 'ClaudeAuras.lua');
+  run(`for _, f in ipairs(EV) do f() end`, 'login'); assert.equal(count(), '0', 'off respecte'); console.log('off respecte'); process.exit(0);
+}
 run(`for _, f in ipairs(EV) do f() end`, 'login');
-assert.equal(run(`local n=0 for _ in pairs(STORE) do n=n+1 end return tostring(n)`, 't'), '0', 'eteint par defaut');
-run(`SlashCmdList.WARCLAUDE("on") for _, f in ipairs(EV) do f() end`, 'on');
+assert.equal(count(), '28', 'auras creees a la connexion');
 const out = run(`return table.concat(OUT, "\\n")`, 't');
 assert(!/FAILED|error|[1-9]\d* failed/.test(out), out);
 const report = run(`
