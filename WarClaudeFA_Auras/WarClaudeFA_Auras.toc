@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: WarClaude - FA Auras
+## Notes: Auras de guerrier pour WarClaude - FA
+## Version: 1.0.0
+## Dependencies: WarClaudeFA
+
+ClaudeAuras.lua
